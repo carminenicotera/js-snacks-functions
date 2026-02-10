@@ -4,7 +4,7 @@ const names = ["Anna", "Luca", "Marco", "Adele", "Giovanni", "Alessandra"];
 
 
 // Dichiara la funzione qui.
-/* function arrayOfIndex (arrNames) {
+/* function arrayOfIndex(arrNames) {
   const initials = [];
   for (let i = 0; i < arrNames.length; i++) {
     const firstLetter = arrNames[i][0];

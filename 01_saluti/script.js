@@ -3,7 +3,7 @@
 const userName = 'Mario';
 
 // Dichiara la funzione qui.
-/* function salutaUser (stringaNomeUser) {
+/* function salutaUser(stringaNomeUser) {
   return 'Ciao ' + stringaNomeUser;
 } */
 const salutaUser = userName => 'Ciao ' + userName;
