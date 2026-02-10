@@ -9,10 +9,30 @@ const name = 'Mario';
 
 
 // Dichiara la funzione qui.
-
+/* function salutaUser(stringaNomeUser) {
+  const time = new Date();
+  let hour = time.getHours();
+  if(hour <= 13) {
+    return 'Buongiorno ' + stringaNomeUser;
+  } else if (hour > 13 && hour <= 17) {
+    return 'Buon pomeriggio ' + stringaNomeUser;
+  }
+  return 'Buonasera ' + stringaNomeUser;
+} */
+const salutaUser = stringaNomeUser => {
+  const time = new Date();
+  let hour = time.getHours();
+  if (hour <= 13) {
+    return 'Buongiorno ' + stringaNomeUser;
+  } else if (hour > 13 && hour <= 17) {
+    return 'Buon pomeriggio ' + stringaNomeUser;
+  }
+  return 'Buonasera ' + stringaNomeUser;
+}
 
 // Invoca la funzione qui e stampa il risultato in console
-
+const result = salutaUser(name);
 
 
 //Risultato atteso se si passa 'Mario' alle 18: // Buonasera Mario.
+console.log(result);
